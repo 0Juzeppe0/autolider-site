@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Доставка и оплата автозапчастей АвтоЛидер.">
+  <title>Доставка и оплата — АвтоЛидер</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__mark">A</span> АвтоЛидер</a>
+      <nav class="main-menu" aria-label="Основное меню">
+        <ul class="main-menu__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="about.html">О компании</a></li>
+          <li><a href="delivery.html" aria-current="page">Доставка и оплата</a></li>
+          <li><a href="faq.html">Вопросы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="accessibility.html">Доступность</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <div class="layout container">
+    <aside class="sidebar" aria-label="Вспомогательное меню">
+      <h2 class="sidebar__title">На странице</h2>
+      <ul class="sidebar__list">
+        <li><a href="#delivery">Доставка</a></li>
+        <li><a href="#payment">Оплата</a></li>
+      </ul>
+    </aside>
+
+    <main id="main" class="content">
+      <h1>Доставка и оплата</h1>
+      <section id="delivery">
+        <h2>Доставка</h2>
+        <ul>
+          <li>Курьером по Москве — от 1 дня, 300 ₽.</li>
+          <li>СДЭК / Почта России — 2–7 дней, от 250 ₽.</li>
+          <li>Самовывоз со склада — бесплатно.</li>
+        </ul>
+      </section>
+      <section id="payment">
+        <h2>Оплата</h2>
+        <ul>
+          <li>Наличными курьеру.</li>
+          <li>Банковской картой онлайн.</li>
+          <li>По счёту для юридических лиц.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <h2>О разработчике</h2>
+        <p>Разработчик: <strong>Иванов Иван Иванович</strong>, e-mail: <a href="mailto:developer@example.ru">developer@example.ru</a></p>
+      </div>
+      <div class="footer__feedback">
+        <h2>Обратная связь</h2>
+        <form id="feedback-form" class="feedback-form" novalidate>
+          <label for="fb-name">Имя *</label>
+          <input id="fb-name" name="name" type="text" required>
+          <label for="fb-email">E-mail *</label>
+          <input id="fb-email" name="email" type="email" required>
+          <label for="fb-msg">Сообщение *</label>
+          <textarea id="fb-msg" name="message" rows="3" required></textarea>
+          <button class="btn" type="submit">Отправить</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <p class="footer__copy">© 2025 АвтоЛидер.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

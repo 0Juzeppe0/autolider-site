@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог автозапчастей АвтоЛидер: тормоза, фильтры, подвеска, электрика, двигатель, расходники.">
+  <title>Каталог — АвтоЛидер</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__mark">A</span> АвтоЛидер</a>
+      <nav class="main-menu" aria-label="Основное меню">
+        <ul class="main-menu__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+          <li><a href="about.html">О компании</a></li>
+          <li><a href="delivery.html">Доставка и оплата</a></li>
+          <li><a href="faq.html">Вопросы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="accessibility.html">Доступность</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <div class="layout container">
+    <aside class="sidebar" aria-label="Вспомогательное меню">
+      <h2 class="sidebar__title">Категории</h2>
+      <ul class="sidebar__list" id="category-list">
+        <li><a href="#cat-brakes">Тормозная система</a></li>
+        <li><a href="#cat-filters">Фильтры</a></li>
+        <li><a href="#cat-suspension">Подвеска</a></li>
+        <li><a href="#cat-electric">Электрика</a></li>
+        <li><a href="#cat-engine">Двигатель</a></li>
+        <li><a href="#cat-consumables">Расходники</a></li>
+      </ul>
+    </aside>
+
+    <main id="main" class="content">
+      <h1>Каталог автозапчастей</h1>
+
+      <!-- Кнопка открытия корзины -->
+      <p>
+        <button class="btn" type="button" id="cart-open" aria-controls="cart-panel" aria-expanded="false">
+          Корзина <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </p>
+
+      <!-- Тормозная система -->
+      <section id="cat-brakes" class="category">
+        <h2>Тормозная система</h2>
+        <div class="cards">
+          <article class="card" data-id="1" data-name="Тормозные колодки" data-price="2490">
+            <img src="img/brake.jpg" alt="Тормозные колодки передние" width="300" height="200">
+            <h3>Тормозные колодки</h3>
+            <p class="price">2 490 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="2" data-name="Тормозной диск" data-price="4190">
+            <img src="img/disc.jpg" alt="Тормозной диск" width="300" height="200">
+            <h3>Тормозной диск</h3>
+            <p class="price">4 190 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="3" data-name="Тормозной суппорт" data-price="6890">
+            <img src="img/caliper.jpg" alt="Тормозной суппорт" width="300" height="200">
+            <h3>Тормозной суппорт</h3>
+            <p class="price">6 890 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="4" data-name="Тормозной шланг" data-price="1290">
+            <img src="img/hose.jpg" alt="Тормозной шланг" width="300" height="200">
+            <h3>Тормозной шланг</h3>
+            <p class="price">1 290 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Фильтры -->
+      <section id="cat-filters" class="category">
+        <h2>Фильтры</h2>
+        <div class="cards">
+          <article class="card" data-id="5" data-name="Масляный фильтр" data-price="590">
+            <img src="img/filter.jpg" alt="Масляный фильтр" width="300" height="200">
+            <h3>Масляный фильтр</h3>
+            <p class="price">590 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="6" data-name="Воздушный фильтр" data-price="790">
+            <img src="img/air.jpg" alt="Воздушный фильтр" width="300" height="200">
+            <h3>Воздушный фильтр</h3>
+            <p class="price">790 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="7" data-name="Топливный фильтр" data-price="1190">
+            <img src="img/fuel.jpg" alt="Топливный фильтр" width="300" height="200">
+            <h3>Топливный фильтр</h3>
+            <p class="price">1 190 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="8" data-name="Салонный фильтр" data-price="690">
+            <img src="img/cabin.jpg" alt="Салонный фильтр" width="300" height="200">
+            <h3>Салонный фильтр</h3>
+            <p class="price">690 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Подвеска -->
+      <section id="cat-suspension" class="category">
+        <h2>Подвеска</h2>
+        <div class="cards">
+          <article class="card" data-id="9" data-name="Амортизатор" data-price="3890">
+            <img src="img/shock.jpg" alt="Амортизатор задний" width="300" height="200">
+            <h3>Амортизатор</h3>
+            <p class="price">3 890 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="10" data-name="Пружина подвески" data-price="2790">
+            <img src="img/spring.jpg" alt="Пружина подвески" width="300" height="200">
+            <h3>Пружина подвески</h3>
+            <p class="price">2 790 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="11" data-name="Рычаг подвески" data-price="4590">
+            <img src="img/arm.jpg" alt="Рычаг подвески" width="300" height="200">
+            <h3>Рычаг подвески</h3>
+            <p class="price">4 590 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="12" data-name="Шаровая опора" data-price="1890">
+            <img src="img/ball.jpg" alt="Шаровая опора" width="300" height="200">
+            <h3>Шаровая опора</h3>
+            <p class="price">1 890 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Электрика -->
+      <section id="cat-electric" class="category">
+        <h2>Электрика</h2>
+        <div class="cards">
+          <article class="card" data-id="13" data-name="Свечи зажигания" data-price="1290">
+            <img src="img/spark.jpg" alt="Свечи зажигания" width="300" height="200">
+            <h3>Свечи зажигания</h3>
+            <p class="price">1 290 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="14" data-name="Аккумулятор" data-price="8990">
+            <img src="img/battery.jpg" alt="Аккумулятор" width="300" height="200">
+            <h3>Аккумулятор</h3>
+            <p class="price">8 990 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="15" data-name="Генератор" data-price="12490">
+            <img src="img/generator.jpg" alt="Генератор" width="300" height="200">
+            <h3>Генератор</h3>
+            <p class="price">12 490 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="16" data-name="Стартер" data-price="9890">
+            <img src="img/starter.jpg" alt="Стартер" width="300" height="200">
+            <h3>Стартер</h3>
+            <p class="price">9 890 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Двигатель -->
+      <section id="cat-engine" class="category">
+        <h2>Двигатель</h2>
+        <div class="cards">
+          <article class="card" data-id="17" data-name="Ремень ГРМ" data-price="1690">
+            <img src="img/belt.jpg" alt="Ремень ГРМ" width="300" height="200">
+            <h3>Ремень ГРМ</h3>
+            <p class="price">1 690 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="18" data-name="Водяной насос" data-price="3290">
+            <img src="img/pump.jpg" alt="Водяной насос" width="300" height="200">
+            <h3>Водяной насос</h3>
+            <p class="price">3 290 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="19" data-name="Прокладка ГБЦ" data-price="2190">
+            <img src="img/gasket.jpg" alt="Прокладка ГБЦ" width="300" height="200">
+            <h3>Прокладка ГБЦ</h3>
+            <p class="price">2 190 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="20" data-name="Моторное масло" data-price="2990">
+            <img src="img/oil.jpg" alt="Моторное масло" width="300" height="200">
+            <h3>Моторное масло 5W-40</h3>
+            <p class="price">2 990 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Расходники -->
+      <section id="cat-consumables" class="category">
+        <h2>Расходники</h2>
+        <div class="cards">
+          <article class="card" data-id="21" data-name="Щётки стеклоочистителя" data-price="890">
+            <img src="img/wiper.jpg" alt="Щётки стеклоочистителя" width="300" height="200">
+            <h3>Щётки стеклоочистителя</h3>
+            <p class="price">890 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="22" data-name="Антифриз" data-price="690">
+            <img src="img/coolant.jpg" alt="Антифриз" width="300" height="200">
+            <h3>Антифриз</h3>
+            <p class="price">690 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="23" data-name="Тормозная жидкость" data-price="490">
+            <img src="img/brakefluid.jpg" alt="Тормозная жидкость" width="300" height="200">
+            <h3>Тормозная жидкость</h3>
+            <p class="price">490 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="card" data-id="24" data-name="Стеклоомыватель" data-price="350">
+            <img src="img/antifreeze.jpg" alt="Стеклоомыватель" width="300" height="200">
+            <h3>Стеклоомыватель</h3>
+            <p class="price">350 ₽</p>
+            <div class="card__actions">
+              <button class="btn btn--small" type="button" data-add>В корзину</button>
+              <a class="btn btn--small" href="product.html">Подробнее</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Выезжающая панель корзины -->
+  <aside class="cart-panel" id="cart-panel" aria-label="Корзина" aria-hidden="true">
+    <div class="cart-panel__header">
+      <h2>Корзина</h2>
+      <button class="cart-panel__close" type="button" id="cart-close" aria-label="Закрыть корзину">×</button>
+    </div>
+    <div class="cart-panel__body" id="cart-items"></div>
+    <p class="cart-panel__empty" id="cart-empty">Корзина пуста.</p>
+    <div class="cart-panel__footer">
+      <div class="cart-panel__total"><span>Итого:</span> <strong id="cart-total">0 ₽</strong></div>
+      <button class="btn btn--accent" type="button" id="cart-checkout">Оформить заказ</button>
+      <button class="btn" type="button" id="cart-clear">Очистить</button>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cart-overlay" hidden></div>
+
+  <!-- Форма заказа -->
+  <section id="order" class="order-section container" hidden>
+    <h2>Оформление заказа</h2>
+    <form id="checkout-form" class="checkout-form" novalidate>
+      <label for="order-name">Имя *</label>
+      <input id="order-name" name="name" type="text" required>
+      <label for="order-email">E-mail *</label>
+      <input id="order-email" name="email" type="email" required>
+      <label for="order-phone">Телефон *</label>
+      <input id="order-phone" name="phone" type="tel" required>
+      <button class="btn" type="submit">Отправить заказ</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <h2>О разработчике</h2>
+        <p>Разработчик: <strong>Иванов Иван Иванович</strong>, e-mail: <a href="mailto:developer@example.ru">developer@example.ru</a></p>
+        <p>Владелец: ООО «АвтоЛидер», e-mail: <a href="mailto:info@autolider.ru">info@autolider.ru</a></p>
+      </div>
+      <div class="footer__feedback">
+        <h2>Обратная связь</h2>
+        <form id="feedback-form" class="feedback-form" novalidate>
+          <label for="fb-name">Имя *</label>
+          <input id="fb-name" name="name" type="text" required>
+          <label for="fb-email">E-mail *</label>
+          <input id="fb-email" name="email" type="email" required>
+          <label for="fb-msg">Сообщение *</label>
+          <textarea id="fb-msg" name="message" rows="3" required></textarea>
+          <button class="btn" type="submit">Отправить</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <p class="footer__copy">© 2025 АвтоЛидер.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

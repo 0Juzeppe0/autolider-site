@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Частые вопросы об автозапчастях и заказах АвтоЛидер.">
+  <title>Вопросы — АвтоЛидер</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__mark">A</span> АвтоЛидер</a>
+      <nav class="main-menu" aria-label="Основное меню">
+        <ul class="main-menu__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="about.html">О компании</a></li>
+          <li><a href="delivery.html">Доставка и оплата</a></li>
+          <li><a href="faq.html" aria-current="page">Вопросы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="accessibility.html">Доступность</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <div class="layout container">
+    <aside class="sidebar" aria-label="Вспомогательное меню">
+      <h2 class="sidebar__title">На странице</h2>
+      <ul class="sidebar__list">
+        <li><a href="#search-faq">Поиск по вопросам</a></li>
+        <li><a href="#faq-list">Список вопросов</a></li>
+      </ul>
+    </aside>
+
+    <main id="main" class="content">
+      <h1>Частые вопросы</h1>
+
+      <section id="search-faq">
+        <h2>Поиск по вопросам</h2>
+        <form class="search-form" role="search" onsubmit="return false;">
+          <label for="faq-search" class="visually-hidden">Поиск по вопросам</label>
+          <input id="faq-search" type="search" placeholder="Например: доставка">
+          <button class="btn" type="submit">Найти</button>
+        </form>
+        <p class="hint" id="faq-search-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section id="faq-list">
+        <h2>Список вопросов</h2>
+        <div class="faq">
+          <details>
+            <summary>Как оформить заказ?</summary>
+            <p>Выберите товар в каталоге, нажмите «Подробнее» и заполните форму заказа.</p>
+          </details>
+          <details>
+            <summary>Сколько идёт доставка?</summary>
+            <p>По Москве — от 1 дня, по России — 2–7 дней.</p>
+          </details>
+          <details>
+            <summary>Можно ли вернуть товар?</summary>
+            <p>Да, в течение 14 дней с момента получения при сохранении упаковки.</p>
+          </details>
+          <details>
+            <summary>Есть ли гарантия?</summary>
+            <p>Да, на все товары действует гарантия от 6 до 24 месяцев.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <h2>О разработчике</h2>
+        <p>Разработчик: <strong>Иванов Иван Иванович</strong>, e-mail: <a href="mailto:developer@example.ru">developer@example.ru</a></p>
+      </div>
+      <div class="footer__feedback">
+        <h2>Обратная связь</h2>
+        <form id="feedback-form" class="feedback-form" novalidate>
+          <label for="fb-name">Имя *</label>
+          <input id="fb-name" name="name" type="text" required>
+          <label for="fb-email">E-mail *</label>
+          <input id="fb-email" name="email" type="email" required>
+          <label for="fb-msg">Сообщение *</label>
+          <textarea id="fb-msg" name="message" rows="3" required></textarea>
+          <button class="btn" type="submit">Отправить</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <p class="footer__copy">© 2025 АвтоЛидер.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

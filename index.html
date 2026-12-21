@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="АвтоЛидер — интернет-магазин автозапчастей: двигатель, тормоза, подвеска, фильтры, электрика. Доставка по России.">
+  <title>АвтоЛидер — автозапчасти с доставкой</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="АвтоЛидер — на главную">
+        <span class="logo__mark">A</span> АвтоЛидер
+      </a>
+      <nav class="main-menu" aria-label="Основное меню">
+        <ul class="main-menu__list">
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="about.html">О компании</a></li>
+          <li><a href="delivery.html">Доставка и оплата</a></li>
+          <li><a href="faq.html">Вопросы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="accessibility.html">Доступность</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <div class="layout container">
+    <aside class="sidebar" aria-label="Вспомогательное меню">
+      <h2 class="sidebar__title">Разделы страницы</h2>
+      <ul class="sidebar__list">
+        <li><a href="#hero">О магазине</a></li>
+        <li><a href="#advantages">Преимущества</a></li>
+        <li><a href="#popular">Популярные товары</a></li>
+        <li><a href="#search-block">Поиск по каталогу</a></li>
+      </ul>
+    </aside>
+
+    <main id="main" class="content">
+      <section id="hero" class="hero">
+        <h1>Автозапчасти для любых автомобилей</h1>
+        <p>Более 50 000 позиций в наличии. Оригинал и качественные аналоги. Доставка по всей России от 1 дня.</p>
+        <a class="btn" href="catalog.html">Перейти в каталог</a>
+      </section>
+
+      <section id="advantages" class="advantages">
+        <h2>Почему выбирают нас</h2>
+        <ul class="advantages__list">
+          <li>✔ Гарантия на все товары</li>
+          <li>✔ Подбор по VIN</li>
+          <li>✔ Доставка от 1 дня</li>
+          <li>✔ Возврат в течение 14 дней</li>
+        </ul>
+      </section>
+
+      <section id="popular" class="popular">
+        <h2>Популярные товары</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="img/brake.jpg" alt="Тормозные колодки передние" width="300" height="200">
+            <h3>Тормозные колодки</h3>
+            <p class="price">2 490 ₽</p>
+            <a class="btn btn--small" href="product.html">Подробнее</a>
+          </article>
+          <article class="card">
+            <img src="img/filter.jpg" alt="Масляный фильтр" width="300" height="200">
+            <h3>Масляный фильтр</h3>
+            <p class="price">590 ₽</p>
+            <a class="btn btn--small" href="product.html">Подробнее</a>
+          </article>
+          <article class="card">
+            <img src="img/shock.jpg" alt="Амортизатор задний" width="300" height="200">
+            <h3>Амортизатор</h3>
+            <p class="price">3 890 ₽</p>
+            <a class="btn btn--small" href="product.html">Подробнее</a>
+          </article>
+          <article class="card">
+            <img src="img/spark.jpg" alt="Свечи зажигания" width="300" height="200">
+            <h3>Свечи зажигания</h3>
+            <p class="price">1 290 ₽</p>
+            <a class="btn btn--small" href="product.html">Подробнее</a>
+          </article>
+          <article class="card">
+            <img src="img/battery.jpg" alt="Аккумулятор" width="300" height="200">
+            <h3>Аккумулятор</h3>
+            <p class="price">8 990 ₽</p>
+            <a class="btn btn--small" href="product.html">Подробнее</a>
+          </article>
+          <article class="card">
+            <img src="img/belt.jpg" alt="Ремень ГРМ" width="300" height="200">
+            <h3>Ремень ГРМ</h3>
+            <p class="price">1 690 ₽</p>
+            <a class="btn btn--small" href="product.html">Подробнее</a>
+          </article>
+          <article class="card">
+            <img src="img/oil.jpg" alt="Моторное масло" width="300" height="200">
+            <h3>Моторное масло</h3>
+            <p class="price">2 990 ₽</p>
+            <a class="btn btn--small" href="product.html">Подробнее</a>
+          </article>
+          <article class="card">
+            <img src="img/disc.jpg" alt="Тормозной диск" width="300" height="200">
+            <h3>Тормозной диск</h3>
+            <p class="price">4 190 ₽</p>
+            <a class="btn btn--small" href="product.html">Подробнее</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="search-block" class="search-block">
+        <h2>Поиск по каталогу</h2>
+        <form class="search-form" role="search" onsubmit="return false;">
+          <label for="site-search" class="visually-hidden">Поиск товаров</label>
+          <input id="site-search" type="search" placeholder="Например: колодки" aria-label="Поиск товаров">
+          <button class="btn" type="submit">Найти</button>
+        </form>
+        <p class="hint">Введите минимум 2 символа. Поиск работает по названию и артикулу.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <h2>О разработчике</h2>
+        <p>Сайт разработан студентом: <strong>Иванов Иван Иванович</strong></p>
+        <p>E-mail: <a href="mailto:developer@example.ru">developer@example.ru</a></p>
+        <p>Владелец сайта: ООО «АвтоЛидер», e-mail: <a href="mailto:info@autolider.ru">info@autolider.ru</a></p>
+      </div>
+      <div class="footer__feedback">
+        <h2>Обратная связь</h2>
+        <form id="feedback-form" class="feedback-form" novalidate>
+          <label for="fb-name">Имя *</label>
+          <input id="fb-name" name="name" type="text" required>
+          <label for="fb-email">E-mail *</label>
+          <input id="fb-email" name="email" type="email" required>
+          <label for="fb-msg">Отзыв или замечание *</label>
+          <textarea id="fb-msg" name="message" rows="3" required></textarea>
+          <button class="btn" type="submit">Отправить</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <p class="footer__copy">© 2025 АвтоЛидер. Все права защищены.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
